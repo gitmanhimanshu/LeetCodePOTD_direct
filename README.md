@@ -247,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/gitmanhimanshu/LeetCodePOTD_direct/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/gitmanhimanshu/LeetCodePOTD_direct/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/gitmanhimanshu/LeetCodePOTD_direct/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/gitmanhimanshu/LeetCodePOTD_direct/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/gitmanhimanshu/LeetCodePOTD_direct/tree/main/1927-sum-game/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/gitmanhimanshu/LeetCodePOTD_direct/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/gitmanhimanshu/LeetCodePOTD_direct/tree/master/2213-longest-substring-of-one-repeating-character) |
