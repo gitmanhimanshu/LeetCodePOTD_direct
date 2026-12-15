@@ -1,45 +1,49 @@
+import java.util.ArrayList;
+import java.util.List;
+
 class Solution {
+    int bottom, right;
+
     public int[][] findFarmland(int[][] land) {
-        
-    }
-}
-class Solution {
-    public int[][] findFarmland(int[][] land) {
-        List<int[]> ans = new ArrayList<>();
+        List<List<Integer>> farmland = new ArrayList<>();
 
-        int m = land.length;
-        int n = land[0].length;
-
-        for (int i = 0; i < m; i++) {
-            for (int j = 0; j < n; j++) {
-
+        for (int i = 0; i < land.length; i++) {
+            for (int j = 0; j < land[0].length; j++) {
                 if (land[i][j] == 1) {
-
-                    int r = i, c = j;
-
-                    // Find bottom-right corner
-                    while (r < m && land[r][j] == 1) {
-                        r++;
-                    }
-
-                    while (c < n && land[i][c] == 1) {
-                        c++;
-                    }
-
-                    ans.add(new int[]{
-                        i, j, r - 1, c - 1
-                    });
-
-                    // Mark farmland as visited
-                    for (int x = i; x < r; x++) {
-                        for (int y = j; y < c; y++) {
-                            land[x][y] = 0;
-                        }
-                    }
+                    bottom = i;
+                    right = j;
+                    List<Integer> currentFarmland = new ArrayList<>();
+                    currentFarmland.add(i);
+                    currentFarmland.add(j);
+                    exploreFarmland(land, i, j);
+                    currentFarmland.add(bottom);
+                    currentFarmland.add(right);
+                    farmland.add(new ArrayList<>(currentFarmland));
                 }
             }
         }
 
-        return ans.toArray(new int[ans.size()][]);
+        int[][] result = new int[farmland.size()][4];
+        for (int i = 0; i < farmland.size(); i++) {
+            for (int j = 0; j < farmland.get(i).size(); j++) {
+                result[i][j] = farmland.get(i).get(j);
+            }
+        }
+
+        return result;
     }
+
+    void exploreFarmland(int[][] land, int i, int j) {
+        if (i < 0 || j < 0 || j >= land[0].length || i >= land.length || land[i][j] == 0) {
+            return;
+        }
+
+        bottom = Math.max(bottom, i);
+        right = Math.max(right, j);
+        land[i][j] = 0;
+
+        exploreFarmland(land, i + 1, j);
+        exploreFarmland(land, i, j + 1);
+    }
+
 }
