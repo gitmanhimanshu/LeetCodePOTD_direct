@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3727-maximum-alternating-sum-of-squares](https://github.com/gitmanhimanshu/LeetCodePOTD_direct/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/gitmanhimanshu/LeetCodePOTD_direct/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gitmanhimanshu/LeetCodePOTD_direct/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/gitmanhimanshu/LeetCodePOTD_direct/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/gitmanhimanshu/LeetCodePOTD_direct/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/gitmanhimanshu/LeetCodePOTD_direct/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/gitmanhimanshu/LeetCodePOTD_direct/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/gitmanhimanshu/LeetCodePOTD_direct/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/gitmanhimanshu/LeetCodePOTD_direct/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/gitmanhimanshu/LeetCodePOTD_direct/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/gitmanhimanshu/LeetCodePOTD_direct/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Number Theory
 |  |
 | ------- |
